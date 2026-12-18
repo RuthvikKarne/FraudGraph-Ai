@@ -1,0 +1,40 @@
+# Phase 0 validation report
+
+Scope: documentation and environment inspection only. No application, ML or frontend test suite exists yet; no model training or benchmark execution occurred.
+
+Environment commands executed: git status / file inventory; Python, Node, npm and Docker versions; nvidia-smi; docker info; PowerShell CIM hardware queries. Versions/GPU returned successfully. Docker engine check failed (missing named pipe); CIM access denied. These are recorded environment limitations, not passing runtime checks.
+
+Reference collection: public GitHub API requests succeeded for initial records, then returned rate limits. Connected GitHub reads completed remaining commit metadata and README review. No upstream scripts executed. Full text literature review and component-level license/compatibility validation remain outstanding.
+
+Offline validation commands and results are recorded after final document generation below. Checks cover required document presence, local Markdown links, code-fence balance, unique reference inventory, full commit hashes and Python script syntax. They do not validate external URL availability, Mermaid rendering, scientific correctness or runtime compatibility.
+
+Executed results:
+
+| Command | Actual outcome |
+| --- | --- |
+| `python scripts/finalize_reference_review.py` | 23 records rendered; all exact commit hashes present |
+| `python scripts/validate_docs.py` | 18 Markdown files, 24 local links, 23 references, 0 errors |
+| `git diff --check` | Exit 0; no whitespace errors in tracked diff (new files separately covered by documentation checks) |
+
+An initial metadata inspection encountered Windows console Unicode encoding failure; rerunning with UTF-8 output succeeded. Initial sandbox public-network request failed DNS; approved network execution and connector fallback supplied the review data. These failures did not produce application test results.
+
+# Phase 1 validation report
+
+Scope: system design and generated contract consistency. No HTTP server, database, model or frontend exists yet. No runtime security or recovery test is claimed.
+
+| Executed command | Actual outcome |
+| --- | --- |
+| `python scripts/build_contracts.py` | Generated OpenAPI JSON: 32 paths, 36 operations, 51 schemas |
+| `python scripts/validate_docs.py` | 30 Markdown files, 44 local links, 23 references, 0 errors |
+| `python -m unittest discover -s tests -v` | 7 tests passed |
+| `git diff --check` | Exit 0, no whitespace errors in tracked changes |
+
+Tests check generated-file drift, reference resolution, authentication/access annotations and required mutation headers, path parameter/operation ID consistency, temporal/money/feedback/promotion schema boundaries, bounded list/graph contracts and asynchronous jobs for slow operations. These checks do not implement business rules or exercise requests. Initial run passed; after fixing model artifact nullability, user version output and job metadata/Location headers, regeneration and all seven tests passed again.
+
+Limitations: no full OpenAPI specification validator installed; Mermaid diagrams have not been rendered. CI workflow is written but not pushed/executed remotely. Recovery RPO/RTO, capacity and rate limits are design targets only. Runtime dependencies remain uninstalled. Phase 0 environment/research/license limitations still apply.
+
+# Phase 2 executed validation
+
+`python -m ml.datasets.pipeline --kind synthetic --output data/synthetic/v1` succeeded: 290 training, 50 validation, 150 test rows. Illicit/licit/unknown counts respectively: 11/237/42, 1/42/7, 6/123/21. These are synthetic fixture counts, not benchmark metrics.
+
+`python -m unittest discover -s tests -v`: 13 tests passed (7 contract, 6 dataset). Covered deterministic bytes, immutable output directory, future node/edge/label masking, train-only transform isolation, missing-value handling, unknown labels, invalid/duplicate/dangling data and Elliptic schema/aggregate exclusion on an artificial fixture. No full Elliptic import or model training executed.

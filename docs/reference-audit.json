@@ -1,0 +1,442 @@
+[
+  {
+    "repository": "donnemartin/system-design-primer",
+    "checked_at": "2026-12-18T15:56:06.595617+00:00",
+    "html_url": "https://github.com/donnemartin/system-design-primer",
+    "default_branch": "master",
+    "pushed_at": "2026-09-15T01:10:09Z",
+    "archived": false,
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+    "commit_date": "2026-03-20T01:52:18Z",
+    "readme_url": "https://github.com/donnemartin/system-design-primer/blob/ae9bbd7b02d90b9866215de185217d33f39ab733/README.md",
+    "readme_sha256": "390a8cad315d703c10cfbdf6832c2f320882bd4c3feaf2cea78c820995903cf1",
+    "review_note": "Architecture tradeoffs; reference only; README states CC BY 4.0; no runtime dependency."
+  },
+  {
+    "repository": "binhnguyennus/awesome-scalability",
+    "checked_at": "2026-12-18T15:56:06.596617+00:00",
+    "html_url": "https://github.com/binhnguyennus/awesome-scalability",
+    "default_branch": "master",
+    "pushed_at": "2026-01-04T03:51:47Z",
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit": "c9ca9f248d4dbbde63a8460188f6324f00f34ddd",
+    "commit_date": "2026-01-04T03:51:41Z",
+    "readme_url": "https://github.com/binhnguyennus/awesome-scalability/blob/c9ca9f248d4dbbde63a8460188f6324f00f34ddd/README.md",
+    "readme_sha256": "17fad8e9fca73ce95d73f703a733af05c76496fa36433abebeadfdc8daae1167",
+    "review_note": "Scaling case studies; reference only; linked articles retain separate rights."
+  },
+  {
+    "repository": "joelparkerhenderson/architecture-decision-record",
+    "checked_at": "2026-12-18T15:56:06.596617+00:00",
+    "html_url": "https://github.com/architecture-decision-record/architecture-decision-record",
+    "default_branch": "main",
+    "pushed_at": "2026-12-04T16:32:32Z",
+    "archived": false,
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "commit": "0df435f000456d3919d121975f24f4341bc6d1fd",
+    "commit_date": "2026-12-04T16:32:30Z",
+    "readme_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0df435f000456d3919d121975f24f4341bc6d1fd/README.md",
+    "readme_sha256": "0697a053e855f2787ac10d0ff2830f84c7b3759ef171d391be89eab6217c35f7",
+    "review_note": "ADR context/decision/consequences pattern; reference only; resolve license before template reuse."
+  },
+  {
+    "repository": "fastapi/full-stack-fastapi-template",
+    "checked_at": "2026-12-18T15:56:06.597583+00:00",
+    "html_url": "https://github.com/fastapi/full-stack-fastapi-template",
+    "default_branch": "master",
+    "pushed_at": "2026-12-09T19:56:14Z",
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit": "a79cf1cd4c4b3884b24a9361844726736ae423fb",
+    "commit_date": "2026-12-05T11:27:47Z",
+    "readme_url": "https://github.com/fastapi/full-stack-fastapi-template/blob/a79cf1cd4c4b3884b24a9361844726736ae423fb/README.md",
+    "readme_sha256": "0efd6a53be63b7de181bff854f601a87e6be5b4ab39e69ad696505122455931d",
+    "review_note": "API/auth/deployment patterns; React/Vite and SQLModel differ from requested Next.js/SQLAlchemy."
+  },
+  {
+    "repository": "GokuMohandas/Made-With-ML",
+    "checked_at": "2026-12-18T15:56:08.132645+00:00",
+    "html_url": "https://github.com/GokuMohandas/Made-With-ML",
+    "default_branch": "main",
+    "pushed_at": "2026-03-04T23:44:21Z",
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit": "3361aeb8ddfc2affdba9f545c978c38c85cee764",
+    "commit_date": "2026-03-04T23:44:17Z",
+    "readme_url": "https://github.com/GokuMohandas/Made-With-ML/blob/3361aeb8ddfc2affdba9f545c978c38c85cee764/README.md",
+    "readme_sha256": "de3c1169085f5092d203330e50c442004f0939217f6aed123857d08253aff450",
+    "review_note": "Experiment provenance and ML lifecycle; tutorial recommends Python 3.10; do not copy environment."
+  },
+  {
+    "repository": "anthropics/skills",
+    "checked_at": "2026-12-18T15:56:08.970632+00:00",
+    "html_url": "https://github.com/anthropics/skills",
+    "default_branch": "main",
+    "pushed_at": "2026-12-17T21:38:31Z",
+    "archived": false,
+    "license": null,
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "commit_date": "2026-12-04T17:28:56Z",
+    "readme_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/README.md",
+    "readme_sha256": "1fca448ca17ccf901bd068c661209b15300bc5be3f039ba1a616c3a13a374ccb",
+    "review_note": "Frontend-design candidate for Phase 16; per-skill license and scripts require review; not installed."
+  },
+  {
+    "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "checked_at": "2026-12-18T15:56:10.608647+00:00",
+    "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "default_branch": "main",
+    "pushed_at": "2026-12-18T13:05:04Z",
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit": "0c17f2c5cf3bb1fc5fc21eb5f30dbd47ef8653a5",
+    "commit_date": "2026-12-18T13:05:03Z",
+    "readme_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/0c17f2c5cf3bb1fc5fc21eb5f30dbd47ef8653a5/README.md",
+    "readme_sha256": "3c089324f7219ccf8413b2d4d51a298fef7c0760a241b8990dbf83be0238e0d6",
+    "review_note": "Design/accessibility guidance for Phase 16; Python search tooling; review installer and skill before adoption."
+  },
+  {
+    "repository": "vercel-labs/agent-skills",
+    "checked_at": "2026-12-18T15:56:12.093767+00:00",
+    "html_url": "https://github.com/vercel-labs/agent-skills",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T12:34:38Z",
+    "archived": false,
+    "license": null,
+    "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+    "commit_date": "2026-12-11T12:33:57Z",
+    "readme_url": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/README.md",
+    "readme_sha256": "9429e781e3fb2f005e619b96fe18cdc59f8db38b619a4c98f0c46c86357e56a0",
+    "review_note": "React performance and composition candidate; inspect per-skill license/instructions; not installed."
+  },
+  {
+    "repository": "shadcn-ui/ui",
+    "checked_at": "2026-12-18T15:56:13.044729+00:00",
+    "html_url": "https://github.com/shadcn-ui/ui",
+    "default_branch": "main",
+    "pushed_at": "2026-12-17T16:51:15Z",
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit": "b19754fa65a9b47d361d1c4c3d4167505fdaf41c",
+    "commit_date": "2026-12-17T16:51:12Z",
+    "readme_url": "https://github.com/shadcn-ui/ui/blob/b19754fa65a9b47d361d1c4c3d4167505fdaf41c/README.md",
+    "readme_sha256": "bb0869848a2063e405b141aa6fae8b10f132ac45036f613459e2d778b7609619",
+    "review_note": "Component source candidate; verify React/Tailwind peer versions and copied-file notices."
+  },
+  {
+    "repository": "tremorlabs/tremor",
+    "checked_at": "2026-12-18T15:56:13.456752+00:00",
+    "html_url": "https://github.com/tremorlabs/tremor",
+    "default_branch": "main",
+    "pushed_at": "2025-10-10T13:08:24Z",
+    "archived": false,
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "commit": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+    "commit_date": "2025-10-10T13:08:21Z",
+    "readme_url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/README.md",
+    "readme_sha256": "f028db7189ca9785b5232c5d833f7c3ccaa59ec33e6a186f4688f7b2cd798d2c",
+    "review_note": "Analytics reference; defer adoption to avoid duplicating Recharts/shadcn components."
+  },
+  {
+    "repository": "cytoscape/cytoscape.js",
+    "checked_at": "2026-12-18T15:56:14.289039+00:00",
+    "html_url": "https://github.com/cytoscape/cytoscape.js",
+    "default_branch": "unstable",
+    "pushed_at": "2026-12-09T16:46:35Z",
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit": "74bc7328f536883bbe36f09637c79ecbaa34864f",
+    "commit_date": "2026-12-09T16:45:54Z",
+    "readme_url": "https://github.com/cytoscape/cytoscape.js/blob/74bc7328f536883bbe36f09637c79ecbaa34864f/README.md",
+    "readme_sha256": "d76cc17e7f9ca5ca5d5269376ff6445eb02ecfbd86aa17ea8318e99874979a72",
+    "review_note": "Interactive graph candidate; browser/client boundary and bounded graph size require testing."
+  },
+  {
+    "repository": "recharts/recharts",
+    "checked_at": "2026-12-18T15:56:15.458523+00:00",
+    "html_url": "https://github.com/recharts/recharts",
+    "default_branch": "main",
+    "pushed_at": "2026-12-18T13:38:44Z",
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit": "9e3d922349c9c7fd76e7c11e054b2e85d1ad3a1b",
+    "commit_date": "2026-12-18T08:49:32Z",
+    "readme_url": "https://github.com/recharts/recharts/blob/9e3d922349c9c7fd76e7c11e054b2e85d1ad3a1b/README.md",
+    "readme_sha256": "f855882c0ab7bfe083228cd0ae2b7dd73a20eb827fee21bebb5fbb4ef297b93a",
+    "review_note": "Charts candidate; React peer and accessibility checks required."
+  },
+  {
+    "repository": "TanStack/table",
+    "checked_at": "2026-12-18T15:56:15.805927+00:00",
+    "html_url": "https://github.com/TanStack/table",
+    "default_branch": "main",
+    "pushed_at": "2026-12-18T15:32:49Z",
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit": "58b1e09dfb5c28f8a0b207fa39942fb37459b683",
+    "commit_date": "2026-12-18T15:29:50Z",
+    "readme_url": "https://github.com/TanStack/table/blob/58b1e09dfb5c28f8a0b207fa39942fb37459b683/README.md",
+    "readme_sha256": "795de1737fefb1baa069f4a2f7f167558e3ec7ed6edc26fa16b7b10337e88cb7",
+    "review_note": "Headless table candidate; test server pagination and React adapter compatibility."
+  },
+  {
+    "repository": "pyg-team/pytorch_geometric",
+    "checked_at": "2026-12-18T15:56:15.902523+00:00",
+    "html_url": "https://github.com/pyg-team/pytorch_geometric",
+    "default_branch": "master",
+    "pushed_at": "2026-12-18T00:29:42Z",
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit": "767ddba738b9203640c7b94279afaf7cfe210e1e",
+    "commit_date": "2026-12-16T17:20:49Z",
+    "readme_url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/README.md",
+    "readme_sha256": "2acfdafff9ba526261751e9b7f02fcdcc9c2aacc7be0a528ced9db41136b4978",
+    "review_note": "GNN implementation candidate; README Python 3.10\u20133.14; pair exact CPU torch/PyG wheels."
+  },
+  {
+    "repository": "twitter-research/tgn",
+    "checked_at": "2026-12-18T15:56:16.388107+00:00",
+    "html_url": "https://github.com/twitter-research/tgn",
+    "default_branch": "master",
+    "pushed_at": "2024-05-28T16:05:00Z",
+    "archived": false,
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "commit": "d55bbe678acabb9fc3879c408fd1f2e15919667c",
+    "commit_date": "2023-06-21T14:40:17Z",
+    "readme_url": "https://github.com/twitter-research/tgn/blob/d55bbe678acabb9fc3879c408fd1f2e15919667c/README.md",
+    "readme_sha256": "155c2b52c1c97a9d5454e5f1780647299b99fa181cbda2ea1d9e0228c8fc3676",
+    "review_note": "Temporal memory reference; old research dependencies and event-time assumptions need port review."
+  },
+  {
+    "repository": "YingtongDou/CARE-GNN",
+    "checked_at": "2026-12-18T15:56:16.682491+00:00",
+    "html_url": "https://github.com/YingtongDou/CARE-GNN",
+    "default_branch": "master",
+    "pushed_at": "2022-10-11T11:15:56Z",
+    "archived": false,
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "commit": "a64ff7523e187a24251f7ca88435d2c9d8f7dcd9",
+    "commit_date": "2022-10-11T11:15:56Z",
+    "error": "HTTP Error 403: rate limit exceeded",
+    "review_note": "Camouflage/neighbor sampling reference; README inspected via web; old implementation with correction notes."
+  },
+  {
+    "repository": "online-ml/river",
+    "checked_at": "2026-12-18T15:56:17.328913+00:00",
+    "html_url": "https://github.com/online-ml/river",
+    "default_branch": "main",
+    "pushed_at": "2026-12-17T16:44:23Z",
+    "archived": false,
+    "license": {
+      "key": "bsd-3-clause",
+      "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "spdx_id": "BSD-3-Clause",
+      "url": "https://api.github.com/licenses/bsd-3-clause",
+      "node_id": "MDc6TGljZW5zZTU="
+    },
+    "commit": "c6ecd7aa91e0b651b6758918378dceb43a555de5",
+    "commit_date": "2026-12-17T16:41:42Z",
+    "readme_url": "https://github.com/online-ml/river/blob/c6ecd7aa91e0b651b6758918378dceb43a555de5/README.md",
+    "readme_sha256": "92c6f56635966b25877a8661dc7652a10e27b980d879118f909e4019cb763c98",
+    "review_note": "Drift detector candidate; README Python >=3.11; verify delayed-label semantics."
+  },
+  {
+    "repository": "ContinualAI/avalanche",
+    "checked_at": "2026-12-18T15:56:17.665931+00:00",
+    "html_url": "https://github.com/ContinualAI/avalanche",
+    "default_branch": "master",
+    "pushed_at": "2025-03-11T16:17:01Z",
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit": "eb075be393e1f458b2c352514ff6c17b5a2c0f4e",
+    "commit_date": "2025-03-11T16:16:55Z",
+    "readme_url": "https://github.com/ContinualAI/avalanche/blob/eb075be393e1f458b2c352514ff6c17b5a2c0f4e/README.md",
+    "readme_sha256": "362c7a4743793a6cc18ac33fef3844996ae20af2df3bd756f6565b223398f6e3",
+    "review_note": "Replay/evaluation reference; defer full framework; check torch compatibility before adoption."
+  },
+  {
+    "repository": "microsoft/graphrag",
+    "checked_at": "2026-12-18T15:56:17.841907+00:00",
+    "html_url": "https://github.com/microsoft/graphrag",
+    "default_branch": "main",
+    "pushed_at": "2026-12-14T17:08:38Z",
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit": "9f837908c0cac04e3673f52db5f64800ac1cadb9",
+    "commit_date": "2026-12-14T17:07:11Z",
+    "readme_url": "https://github.com/microsoft/graphrag/blob/9f837908c0cac04e3673f52db5f64800ac1cadb9/README.md",
+    "readme_sha256": "36df9326f1e83343fd46373a2a059093590e4c2ad2256d3ed5de5c5e6e492709",
+    "review_note": "Graph retrieval reference; README declares maintenance mode; avoid mandatory costly community indexing."
+  },
+  {
+    "repository": "neo4j/neo4j-graphrag-python",
+    "checked_at": "2026-12-18T15:56:19.008608+00:00",
+    "html_url": "https://github.com/neo4j/neo4j-graphrag-python",
+    "default_branch": "main",
+    "pushed_at": "2026-12-18T14:58:02Z",
+    "archived": false,
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "commit": "919735843e94364a3bda28a8440760503c1f5104",
+    "commit_date": "2026-12-18T14:58:02Z",
+    "review_note": "Graph retriever candidate; README Python 3.10\u20133.14; experimental APIs excluded initially; license unresolved."
+  },
+  {
+    "repository": "langchain-ai/langgraph",
+    "checked_at": "2026-12-18T15:56:19.091647+00:00",
+    "commit": "4748a0f968a89d49985f1a5fdada93897e687afe",
+    "commit_date": "2026-12-17T09:21:36Z",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "archived": false,
+    "pushed_at": "2026-12-18T15:40:06Z",
+    "html_url": "https://github.com/langchain-ai/langgraph",
+    "default_branch": "main",
+    "review_note": "Bounded stateful workflow candidate; independent of LangChain; review checkpoints and version constraints."
+  },
+  {
+    "repository": "explodinggradients/ragas",
+    "checked_at": "2026-12-18T15:56:19.193899+00:00",
+    "canonical_repository": "vibrantlabsai/ragas",
+    "commit": "8c63f10d500c44efbf24fdb9e2920de2104c321c",
+    "commit_date": "2026-11-14T02:30:59Z",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "archived": false,
+    "pushed_at": "2026-11-14T03:06:20Z",
+    "html_url": "https://github.com/vibrantlabsai/ragas",
+    "default_branch": "main",
+    "review_note": "Optional evaluation candidate; repository moved to vibrantlabsai/ragas; human adjudication still required."
+  },
+  {
+    "repository": "mlflow/mlflow",
+    "checked_at": "2026-12-18T15:56:19.311692+00:00",
+    "commit": "e0c3edc736ed5f07ec7b51975954bbe34b8e2ce1",
+    "commit_date": "2026-12-18T15:25:54Z",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "archived": false,
+    "pushed_at": "2026-12-18T15:44:06Z",
+    "html_url": "https://github.com/mlflow/mlflow",
+    "default_branch": "master",
+    "review_note": "Tracking/registry candidate; review model loading security and dependencies; do not run README shell wizard."
+  }
+]

@@ -1,0 +1,13 @@
+name: Design checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check documentation
+        run: python3 scripts/validate_docs.py
+      - name: Check design contract invariants
+        run: python3 -m unittest discover -s tests -v

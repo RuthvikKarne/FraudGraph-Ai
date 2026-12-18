@@ -1,0 +1,56 @@
+{
+  "delay_is_simulated": true,
+  "edge_count": 489,
+  "feature_width": 3,
+  "files": {
+    "edges.json": "05e103ebc262d77ea35a0119dc2aa9e2b1d085bb6a490a50a059509ee23b0749",
+    "test.json": "76919e2bfc2800e7b464d84030c7795e99cb6148f415f0ebdf2d5d2e32590b38",
+    "train.json": "7692556b5dc06b302b35dc48e790aef6fcd97f9c2d4b3bcf29242876c7517e4f",
+    "transform.json": "866134e02367b585f56ba1c353203ef5f636c95af66aa1b65545937b22f65062",
+    "validation.json": "10c5cee90b08f197c94fdb1d5d683440c4505d437274e60451e242b6a05492a8"
+  },
+  "kind": "synthetic",
+  "label_delay_steps": 3,
+  "schema_version": 1,
+  "sources": {
+    "generator_sha256": "690b69497452704a5a36db06db92f5929baf02ca343192a7457b8ca6274efb00"
+  },
+  "split_steps": {
+    "test": [
+      35,
+      49
+    ],
+    "train": [
+      1,
+      29
+    ],
+    "validation": [
+      30,
+      34
+    ]
+  },
+  "statistics": {
+    "test": {
+      "illicit": 6,
+      "licit": 123,
+      "missing_values": 0,
+      "rows": 150,
+      "unknown": 21
+    },
+    "train": {
+      "illicit": 11,
+      "licit": 237,
+      "missing_values": 0,
+      "rows": 290,
+      "unknown": 42
+    },
+    "validation": {
+      "illicit": 1,
+      "licit": 42,
+      "missing_values": 0,
+      "rows": 50,
+      "unknown": 7
+    }
+  },
+  "synthetic": true
+}

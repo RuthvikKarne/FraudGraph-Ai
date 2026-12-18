@@ -1,0 +1,28 @@
+# Implementation tracker
+
+- [x] Inspect repository and available tools.
+- [x] Document product, users, requirements and acceptance evidence.
+- [x] Define primary/secondary research questions and causal evaluation protocol.
+- [x] Create initial verified-record literature matrix and overlap assessment.
+- [x] Inventory requested references and record adoption limits.
+- [x] Write architecture proposal, ADR and compatibility plan.
+- [x] Create canonical Phase 0–22 roadmap and status documents.
+- [ ] Complete full-text dataset/metric extraction and journal quartile verification before research claims.
+- [ ] Review ambiguous/per-file licenses before copying or installing components.
+- [ ] Resolve exact dependency releases and run compatibility checks at implementation time.
+- [ ] Confirm RAM/disk and training feasibility before dataset/model runs.
+- [ ] Make Docker engine available before container validation.
+- [x] Receive user's instruction for Phase 1.
+- [x] Complete Phase 1 system design acceptance gate in docs/roadmap.md.
+- [x] Define C4, components, domain boundaries, ER and financial graph schemas.
+- [x] Define generated API contracts, sequences, lifecycle and data flow.
+- [x] Define threat controls, failure recovery, capacity estimates and ADRs.
+- [x] Execute local documentation and seven design contract checks.
+- [ ] Run CI remotely after authorized publication; workflow is currently local.
+- [ ] Validate OpenAPI with a full specification validator and render Mermaid diagrams before client generation/design publication; current checks are structural.
+- [x] Receive Phase 2 instruction and authorization to push every phase.
+- [x] Implement deterministic synthetic dataset, validated Elliptic adapter and training-only preprocessing.
+- [x] Test duplicate/dangling edges, unknown labels, temporal visibility and transform isolation.
+- [x] Generate 490-row synthetic fixture and hash manifests; document dataset limitations.
+- [ ] Verify Elliptic license/access and execute full-file validation; Phase 2 benchmark gate remains open.
+- [ ] Complete Phases 2–22 sequentially; no implementation milestones currently complete.

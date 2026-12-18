@@ -1,0 +1,67 @@
+[
+  {
+    "repository": "langchain-ai/langgraph",
+    "commit": "4748a0f968a89d49985f1a5fdada93897e687afe",
+    "commit_date": "2026-12-17T09:21:36Z",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "archived": false,
+    "pushed_at": "2026-12-18T15:40:06Z",
+    "html_url": "https://github.com/langchain-ai/langgraph",
+    "default_branch": "main"
+  },
+  {
+    "repository": "mlflow/mlflow",
+    "commit": "e0c3edc736ed5f07ec7b51975954bbe34b8e2ce1",
+    "commit_date": "2026-12-18T15:25:54Z",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "archived": false,
+    "pushed_at": "2026-12-18T15:44:06Z",
+    "html_url": "https://github.com/mlflow/mlflow",
+    "default_branch": "master"
+  },
+  {
+    "repository": "neo4j/neo4j-graphrag-python",
+    "commit": "919735843e94364a3bda28a8440760503c1f5104",
+    "commit_date": "2026-12-18T14:58:02Z",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "archived": false,
+    "pushed_at": "2026-12-18T14:58:02Z",
+    "html_url": "https://github.com/neo4j/neo4j-graphrag-python",
+    "default_branch": "main"
+  },
+  {
+    "repository": "explodinggradients/ragas",
+    "canonical_repository": "vibrantlabsai/ragas",
+    "commit": "8c63f10d500c44efbf24fdb9e2920de2104c321c",
+    "commit_date": "2026-11-14T02:30:59Z",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "archived": false,
+    "pushed_at": "2026-11-14T03:06:20Z",
+    "html_url": "https://github.com/vibrantlabsai/ragas",
+    "default_branch": "main"
+  }
+]
