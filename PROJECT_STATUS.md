@@ -1,6 +1,6 @@
 # Project status
 
-Current stage: Phase 5 graph operator references and tests are present. PyTorch/PyG are unavailable, so trainable GNN acceptance is incomplete. Phase 3 baseline execution is also blocked by PyPI DNS failures. Full Elliptic validation awaits source files/license review.
+Current stage: Phase 6 causal temporal evaluation state and checkpointing implemented. PyTorch/PyG unavailable, so learned temporal model training remains incomplete. Phase 3 baseline and Phase 5 trainable GNN gates remain open. Full Elliptic validation awaits source files/license review.
 
 Completed: repository/environment inspection; PRD and acceptance criteria; prospective research protocol; initial literature/overlap review; engineering standards; reference registry; architecture proposal/ADR; dependency verification plan; development roadmap.
 
@@ -10,4 +10,4 @@ Open gates: full-text literature extraction and journal ranking verification; pe
 
 Phase 4 graph builder produced 490 nodes/489 directed edges on the synthetic fixture and passed cutoff/schema tests. Phase 3 libraries could not be installed after two attempts; model tests are skipped and there are no trained models or benchmark results. No external skills installed. User authorized pushing each phase; Phase 3/4 work is being published with blockers explicit.
 
-Next gate: install pinned CPU PyTorch/PyG packages when network permits; train and validate one real GNN before Phase 6. Complete Phase 3 baseline runs for comparisons. See [GNN status](docs/gnn-models.md).
+Next: Phase 7 drift monitoring can build on verified chronological prediction/feedback records. Before research comparisons, install dependencies and complete Phase 3/5/6 trained-model gates. See [temporal model status](docs/temporal-models.md).

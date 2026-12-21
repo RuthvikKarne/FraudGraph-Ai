@@ -33,4 +33,7 @@
 - [ ] PyTorch Geometric model adapter, sampling and large-graph profiling remain for Phase 5.
 - [x] Implement and test dependency-free GCN, GraphSAGE and GAT reference forward operators.
 - [ ] Phase 5 trainable GNN acceptance incomplete: install PyTorch/PyG and train at least one model before proceeding to Phase 6.
+- [x] Implement causal snapshot iteration, predict-before-feedback release and versioned checkpoints.
+- [x] Test future-node/edge exclusion, delayed labels, strict step order and checkpoint integrity.
+- [ ] Train and compare a learned temporal model with static GNN on chronological data; dependency/data blockers remain.
 - [ ] Complete Phases 2–22 sequentially; no implementation milestones currently complete.
