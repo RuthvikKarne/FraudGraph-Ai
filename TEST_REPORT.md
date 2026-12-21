@@ -50,3 +50,5 @@ Phase 5: PyTorch and PyG availability check returned false for both. Added NumPy
 Phase 6: `python -m unittest tests.test_temporal -v` passed 3 tests: future graph exclusion and predict-before-release, step/version rejection, and checkpoint round-trip/tamper rejection. These test state-machine contracts only; no temporal GNN training or metrics were produced.
 
 Phase 7: `python -m unittest tests.test_drift -v` passed 4 tests, covering PSI, unlabeled-shift classification, verified-label degradation, controlled ADWIN-style and Page-Hinkley changes, and invalid inputs. Controlled tests are unit checks, not detector quality evaluation. No model predictions, Elliptic stream or false-alarm experiment was available.
+
+Phase 8: `python -m unittest tests.test_replay -v` passed 4 tests for release-time gating, duplicate/unknown rejection, bounded replay/checkpoint integrity and forgetting calculation. An initial test found already learned examples were reconsidered at later steps; `receive` now filters `seen`. No model experiment ran.

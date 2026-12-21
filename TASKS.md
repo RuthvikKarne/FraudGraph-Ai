@@ -39,4 +39,7 @@
 - [x] Implement covariate, prediction-shift and released-label performance signals.
 - [x] Test controlled ADWIN-style and Page-Hinkley shifts and ensure unlabeled events are not classified as concept drift.
 - [ ] Calibrate detector thresholds and false alarms on multi-seed real/semisynthetic streams; no trained model or benchmark dataset is available.
+- [x] Implement availability-gated incremental learner and bounded replay buffer.
+- [x] Test delayed labels, duplicates, checkpoint integrity and forgetting calculation.
+- [ ] Integrate replay with a trained graph model and evaluate multiple delay settings; training dependencies remain unavailable.
 - [ ] Complete Phases 2–22 sequentially; no implementation milestones currently complete.
