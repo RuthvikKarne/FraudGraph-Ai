@@ -25,4 +25,10 @@
 - [x] Test duplicate/dangling edges, unknown labels, temporal visibility and transform isolation.
 - [x] Generate 490-row synthetic fixture and hash manifests; document dataset limitations.
 - [ ] Verify Elliptic license/access and execute full-file validation; Phase 2 benchmark gate remains open.
+- [x] Retry baseline dependency installation once; PyPI DNS failed again.
+- [ ] Phase 3 baseline models remain untrained and their three tests skipped; run when pinned dependencies are available.
+- [x] Build cutoff-aware directed transaction graph from verified prepared data.
+- [x] Validate direction, namespace, delayed labels, future edge exclusion and duplicate/dangling rejection.
+- [x] Run graph builder on synthetic fixture and record graph statistics.
+- [ ] PyTorch Geometric model adapter, sampling and large-graph profiling remain for Phase 5.
 - [ ] Complete Phases 2–22 sequentially; no implementation milestones currently complete.

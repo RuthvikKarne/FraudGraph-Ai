@@ -13,6 +13,8 @@ The project will investigate selective no/partial/full model adaptation under dr
 - [Architecture proposal](docs/architecture/proposal.md)
 - [Detailed architecture and API design](docs/architecture/README.md)
 - [Dataset preparation and data cards](docs/datasets.md)
+- [Graph construction](docs/graphs.md)
+- [Baseline models](docs/baselines.md)
 - [Engineering standards](docs/engineering-standards.md)
 - [Skills and references](docs/skills-registry.md)
 - [Third-party license review](docs/third-party-licenses.md)

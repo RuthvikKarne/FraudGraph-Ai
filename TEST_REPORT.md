@@ -38,3 +38,9 @@ Limitations: no full OpenAPI specification validator installed; Mermaid diagrams
 `python -m ml.datasets.pipeline --kind synthetic --output data/synthetic/v1` succeeded: 290 training, 50 validation, 150 test rows. Illicit/licit/unknown counts respectively: 11/237/42, 1/42/7, 6/123/21. These are synthetic fixture counts, not benchmark metrics.
 
 `python -m unittest discover -s tests -v`: 13 tests passed (7 contract, 6 dataset). Covered deterministic bytes, immutable output directory, future node/edge/label masking, train-only transform isolation, missing-value handling, unknown labels, invalid/duplicate/dangling data and Elliptic schema/aggregate exclusion on an artificial fixture. No full Elliptic import or model training executed.
+
+# Phase 3/4 follow-up
+
+Phase 3 dependency retry: `.venv\Scripts\python -m pip install -r requirements-baselines.txt` failed again with DNS resolution errors against `/simple/numpy/`. No baseline model ran. `python -m unittest discover -s tests -v` ran 20 tests: 17 passed and 3 baseline tests skipped because scikit-learn/XGBoost/joblib are unavailable.
+
+Phase 4: `python -m ml.graphs.build --data data/synthetic/v1 --cutoff 49 --output data/processed/synthetic-graph-v1.json` succeeded with 490 nodes, 489 directed edges, 49 steps and 96 masked/unknown labels. Graph tests cover cutoff visibility, delayed labels, direction, edge availability, namespace, duplicate/self/dangling data and graph-grounded statistics. An initial test assertion incorrectly inspected source labels instead of constructed graph labels; corrected to inspect the produced graph, then all available tests passed. `python scripts/validate_docs.py`: 32 Markdown files, 45 local links, 23 references, 0 errors. `git diff --check` passed before the final docs update; run once more before publishing.
