@@ -1,6 +1,6 @@
 # Project status
 
-Current stage: Phase 6 causal temporal evaluation state and checkpointing implemented. PyTorch/PyG unavailable, so learned temporal model training remains incomplete. Phase 3 baseline and Phase 5 trainable GNN gates remain open. Full Elliptic validation awaits source files/license review.
+Current stage: Phase 7 drift signal monitors implemented and tested on controlled streams. PyTorch/PyG unavailable, so Phases 3, 5 and 6 model training gates remain incomplete. Full Elliptic validation awaits source files/license review.
 
 Completed: repository/environment inspection; PRD and acceptance criteria; prospective research protocol; initial literature/overlap review; engineering standards; reference registry; architecture proposal/ADR; dependency verification plan; development roadmap.
 
@@ -10,4 +10,4 @@ Open gates: full-text literature extraction and journal ranking verification; pe
 
 Phase 4 graph builder produced 490 nodes/489 directed edges on the synthetic fixture and passed cutoff/schema tests. Phase 3 libraries could not be installed after two attempts; model tests are skipped and there are no trained models or benchmark results. No external skills installed. User authorized pushing each phase; Phase 3/4 work is being published with blockers explicit.
 
-Next: Phase 7 drift monitoring can build on verified chronological prediction/feedback records. Before research comparisons, install dependencies and complete Phase 3/5/6 trained-model gates. See [temporal model status](docs/temporal-models.md).
+Next: Phase 8 delayed-feedback continual learning can use the availability-aware label stream. Before research comparisons, install dependencies and complete Phases 3/5/6 trained-model gates. See [drift monitoring](docs/drift-monitoring.md).

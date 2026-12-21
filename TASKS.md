@@ -36,4 +36,7 @@
 - [x] Implement causal snapshot iteration, predict-before-feedback release and versioned checkpoints.
 - [x] Test future-node/edge exclusion, delayed labels, strict step order and checkpoint integrity.
 - [ ] Train and compare a learned temporal model with static GNN on chronological data; dependency/data blockers remain.
+- [x] Implement covariate, prediction-shift and released-label performance signals.
+- [x] Test controlled ADWIN-style and Page-Hinkley shifts and ensure unlabeled events are not classified as concept drift.
+- [ ] Calibrate detector thresholds and false alarms on multi-seed real/semisynthetic streams; no trained model or benchmark dataset is available.
 - [ ] Complete Phases 2–22 sequentially; no implementation milestones currently complete.
