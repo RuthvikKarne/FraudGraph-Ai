@@ -42,4 +42,10 @@
 - [x] Implement availability-gated incremental learner and bounded replay buffer.
 - [x] Test delayed labels, duplicates, checkpoint integrity and forgetting calculation.
 - [ ] Integrate replay with a trained graph model and evaluate multiple delay settings; training dependencies remain unavailable.
+- [x] Implement no/partial/full adaptation decision with label gates, reservations and settlement.
+- [x] Test budget exhaustion, duplicates and invalid evidence.
+- [ ] Calibrate policy thresholds and measure actual update costs/validation outcomes.
+- [x] Implement versioned linear contribution explanation and perturbation helper.
+- [x] Test contribution arithmetic, baseline dependence and input validation.
+- [ ] Measure trained-model explanation fidelity/stability and GNN subgraph evidence.
 - [ ] Complete Phases 2–22 sequentially; no implementation milestones currently complete.

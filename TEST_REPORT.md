@@ -52,3 +52,7 @@ Phase 6: `python -m unittest tests.test_temporal -v` passed 3 tests: future grap
 Phase 7: `python -m unittest tests.test_drift -v` passed 4 tests, covering PSI, unlabeled-shift classification, verified-label degradation, controlled ADWIN-style and Page-Hinkley changes, and invalid inputs. Controlled tests are unit checks, not detector quality evaluation. No model predictions, Elliptic stream or false-alarm experiment was available.
 
 Phase 8: `python -m unittest tests.test_replay -v` passed 4 tests for release-time gating, duplicate/unknown rejection, bounded replay/checkpoint integrity and forgetting calculation. An initial test found already learned examples were reconsidered at later steps; `receive` now filters `seen`. No model experiment ran.
+
+Phase 9: `python -m unittest tests.test_adaptation -v` passed 3 tests for all actions, evidence gating, budget reservations and duplicate/invalid operations. Initial test prompted an explicit invariant that verified error requires released labels; added and retested. No model training or cost experiment executed.
+
+Phase 10: `python -m unittest tests.test_explainability -v` passed 3 tests for additive logit contributions, baseline dependence, perturbation change and invalid inputs. No trained model explanation or empirical fidelity/stability result was generated. Initial test had a malformed function call and was corrected; production function unchanged.

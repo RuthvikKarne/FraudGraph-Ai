@@ -19,6 +19,8 @@ The project will investigate selective no/partial/full model adaptation under dr
 - [Temporal model status](docs/temporal-models.md)
 - [Drift monitoring](docs/drift-monitoring.md)
 - [Delayed feedback and replay](docs/continual-learning.md)
+- [Adaptation controller](docs/adaptation.md)
+- [Explainability status](docs/explainability.md)
 - [Engineering standards](docs/engineering-standards.md)
 - [Skills and references](docs/skills-registry.md)
 - [Third-party license review](docs/third-party-licenses.md)

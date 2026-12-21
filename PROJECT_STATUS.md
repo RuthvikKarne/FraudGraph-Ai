@@ -1,6 +1,6 @@
 # Project status
 
-Current stage: Phase 8 delayed feedback/replay reference implemented and tested. Model-based continual learning remains incomplete because baseline/GNN frameworks and Elliptic data are unavailable.
+Current stage: Phase 10 linear explanation reference and perturbation checks implemented. Trained-model explanations remain unavailable because no model dependencies or model artifacts exist.
 
 Completed: repository/environment inspection; PRD and acceptance criteria; prospective research protocol; initial literature/overlap review; engineering standards; reference registry; architecture proposal/ADR; dependency verification plan; development roadmap.
 
@@ -10,4 +10,4 @@ Open gates: full-text literature extraction and journal ranking verification; pe
 
 Phase 4 graph builder produced 490 nodes/489 directed edges on the synthetic fixture and passed cutoff/schema tests. Phase 3 libraries could not be installed after two attempts; model tests are skipped and there are no trained models or benchmark results. No external skills installed. User authorized pushing each phase; Phase 3/4 work is being published with blockers explicit.
 
-Next: Phase 9 resource-aware adaptation controller can consume the tested release and replay state. Before research comparisons, complete trained baseline/GNN gates and obtain permitted Elliptic data. See [delayed feedback and replay](docs/continual-learning.md).
+Next: Phase 11 knowledge graph and traceable evidence storage. Phase 3/5/6 training and measured explanation fidelity remain outstanding gates.
