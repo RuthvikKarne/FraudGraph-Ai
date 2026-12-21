@@ -1,6 +1,6 @@
 # Project status
 
-Current stage: Phase 4 graph construction completed for the lightweight synthetic path. Phase 3 baselines are implemented but blocked on pinned dependencies because repeated PyPI requests fail DNS. Full Elliptic validation is blocked on source files and license review. Phase 5 has not started.
+Current stage: Phase 5 graph operator references and tests are present. PyTorch/PyG are unavailable, so trainable GNN acceptance is incomplete. Phase 3 baseline execution is also blocked by PyPI DNS failures. Full Elliptic validation awaits source files/license review.
 
 Completed: repository/environment inspection; PRD and acceptance criteria; prospective research protocol; initial literature/overlap review; engineering standards; reference registry; architecture proposal/ADR; dependency verification plan; development roadmap.
 
@@ -10,4 +10,4 @@ Open gates: full-text literature extraction and journal ranking verification; pe
 
 Phase 4 graph builder produced 490 nodes/489 directed edges on the synthetic fixture and passed cutoff/schema tests. Phase 3 libraries could not be installed after two attempts; model tests are skipped and there are no trained models or benchmark results. No external skills installed. User authorized pushing each phase; Phase 3/4 work is being published with blockers explicit.
 
-Next: Phase 5 GNN implementation requires PyTorch/PyG dependencies and may be CPU-heavy. First retry dependency setup when network is available. Phase 3 baseline execution remains necessary for comparison. See [graph guide](docs/graphs.md) and [baseline guide](docs/baselines.md).
+Next gate: install pinned CPU PyTorch/PyG packages when network permits; train and validate one real GNN before Phase 6. Complete Phase 3 baseline runs for comparisons. See [GNN status](docs/gnn-models.md).

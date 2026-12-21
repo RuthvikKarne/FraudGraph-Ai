@@ -31,4 +31,6 @@
 - [x] Validate direction, namespace, delayed labels, future edge exclusion and duplicate/dangling rejection.
 - [x] Run graph builder on synthetic fixture and record graph statistics.
 - [ ] PyTorch Geometric model adapter, sampling and large-graph profiling remain for Phase 5.
+- [x] Implement and test dependency-free GCN, GraphSAGE and GAT reference forward operators.
+- [ ] Phase 5 trainable GNN acceptance incomplete: install PyTorch/PyG and train at least one model before proceeding to Phase 6.
 - [ ] Complete Phases 2–22 sequentially; no implementation milestones currently complete.

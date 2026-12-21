@@ -15,6 +15,7 @@ The project will investigate selective no/partial/full model adaptation under dr
 - [Dataset preparation and data cards](docs/datasets.md)
 - [Graph construction](docs/graphs.md)
 - [Baseline models](docs/baselines.md)
+- [Graph model status](docs/gnn-models.md)
 - [Engineering standards](docs/engineering-standards.md)
 - [Skills and references](docs/skills-registry.md)
 - [Third-party license review](docs/third-party-licenses.md)
