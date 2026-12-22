@@ -1,0 +1,110 @@
+{
+  "report_type": "input_readiness_only_no_experiment_results",
+  "python": "3.11.0",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "module_available": {
+    "sklearn": true,
+    "xgboost": true,
+    "torch": true,
+    "torch_geometric": false
+  },
+  "path_presence": {
+    "raw_benchmark_data": true,
+    "model_artifacts": true,
+    "graph_model_artifacts": true,
+    "model_variant_artifacts": false,
+    "uncertainty_artifacts": false,
+    "adaptation_artifacts": false,
+    "delay_sweep_artifacts": false,
+    "explanation_evaluation_artifacts": false,
+    "ablation_artifacts": false,
+    "synthetic_smoke_artifacts": true,
+    "adjudicated_retrieval_set": false
+  },
+  "experiments": [
+    {
+      "id": "A",
+      "name": "Tabular/static/temporal model comparison",
+      "prerequisites": [
+        "real benchmark data",
+        "scikit-learn",
+        "XGBoost",
+        "PyTorch",
+        "PyTorch Geometric"
+      ],
+      "status": "blocked"
+    },
+    {
+      "id": "B",
+      "name": "Update policy and detection/cost frontier",
+      "prerequisites": [
+        "trained baseline and graph models",
+        "chronological stream artifacts"
+      ],
+      "status": "blocked"
+    },
+    {
+      "id": "C",
+      "name": "Label delay and forgetting sweep",
+      "prerequisites": [
+        "trained model predictions",
+        "chronological released-label stream"
+      ],
+      "status": "blocked"
+    },
+    {
+      "id": "D",
+      "name": "Matched compute and latency comparison",
+      "prerequisites": [
+        "runnable model variants",
+        "declared benchmark hardware and repeated runs"
+      ],
+      "status": "blocked"
+    },
+    {
+      "id": "E",
+      "name": "Explanation fidelity and stability",
+      "prerequisites": [
+        "trained model and prediction artifacts",
+        "held-out explanation evaluation set"
+      ],
+      "status": "blocked"
+    },
+    {
+      "id": "F",
+      "name": "Retrieval quality against human gold evidence",
+      "prerequisites": [
+        "case-separated adjudicated question/evidence set",
+        "persistent or benchmark retrieval corpus"
+      ],
+      "status": "blocked"
+    },
+    {
+      "id": "G",
+      "name": "Provider generation quality and cost",
+      "prerequisites": [
+        "configured provider",
+        "reviewed prompts and human-scored outputs"
+      ],
+      "status": "blocked"
+    },
+    {
+      "id": "H",
+      "name": "Assistant workflow comparison",
+      "prerequisites": [
+        "configured provider and controlled workflow runtime",
+        "human-scored task set"
+      ],
+      "status": "blocked"
+    },
+    {
+      "id": "I",
+      "name": "Component ablations",
+      "prerequisites": [
+        "completed runnable base pipeline",
+        "paired experiment artifacts for each ablation"
+      ],
+      "status": "blocked"
+    }
+  ]
+}

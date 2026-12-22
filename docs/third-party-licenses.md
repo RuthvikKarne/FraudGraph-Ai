@@ -1,5 +1,7 @@
 # Third-party license review
 
+Project distribution status: **no license selected**. This document reviews upstream references/dependencies only and does not grant a license to FraudGraph AI project files. Obtain a rights-holder decision before choosing and adding a root `LICENSE` file.
+
 No third-party runtime code or external skill is installed or copied by this phase. Repository links, commit metadata and original review notes are recorded in [skills-registry.md](skills-registry.md) and [reference-audit.json](reference-audit.json).
 
 This is an initial compatibility screening, not legal clearance. API SPDX detection is evidence, not a substitute for reading the exact file license. MIT/BSD/Apache-classified candidates can be considered for permissive distribution subject to their notices and terms; transitive packages, datasets, documentation, assets and hosted services require separate review. Project license remains undecided, so final distribution compatibility is not yet asserted.

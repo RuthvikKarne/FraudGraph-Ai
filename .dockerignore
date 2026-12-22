@@ -1,0 +1,12 @@
+.git
+.venv
+__pycache__
+*.py[cod]
+data
+artifacts
+mlruns
+tests
+docs
+.env
+.env.*
+!.env.example

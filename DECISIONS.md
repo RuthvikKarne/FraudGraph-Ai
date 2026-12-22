@@ -13,6 +13,9 @@
 | D-09 | Database-backed durable jobs, no required broker | Accepted design; [ADR 0002](docs/architecture/decisions/0002-runtime-and-storage.md) |
 | D-10 | Explicit temporal coordinates and guarded promotion | Accepted design; [ADR 0003](docs/architecture/decisions/0003-temporal-and-promotion-contracts.md) |
 | D-11 | Scoped server sessions and evidence-first reports | Accepted design; [ADR 0004](docs/architecture/decisions/0004-auth-and-evidence.md) |
+| D-12 | Keep the initial API an explicitly limited research demo | Accepted for Phase 15 implementation; no auth, durable jobs or real records until persistence and security gates are implemented and validated |
+| D-13 | Treat provider output and retrieved text as untrusted and retain human review | Accepted for Phase 17 demo; schema/size constraints and prompt delimiters reduce ambiguity but do not replace tool isolation or adversarial tests |
+| D-14 | Support optional Gemini and Groq through bounded server-side REST adapters | Accepted for the research demo; keys are server-only, one provider is selected by environment, and calls remain disabled by default |
 
 Phase 1 adopts D-02 through D-05 for implementation, subject to dataset validation. Operational model promotion requires authorized human approval; research replay can automate a predeclared causal gate. No operational controls are implemented yet.
 

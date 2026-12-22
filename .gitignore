@@ -8,6 +8,7 @@ __pycache__/
 node_modules/
 .next/
 data/raw/
+elliptic_bitcoin_dataset/
 data/processed/
 artifacts/
 mlruns/

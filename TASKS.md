@@ -26,7 +26,8 @@
 - [x] Generate 490-row synthetic fixture and hash manifests; document dataset limitations.
 - [ ] Verify Elliptic license/access and execute full-file validation; Phase 2 benchmark gate remains open.
 - [x] Retry baseline dependency installation once; PyPI DNS failed again.
-- [ ] Phase 3 baseline models remain untrained and their three tests skipped; run when pinned dependencies are available.
+- [x] Phase 3 logistic regression, random forest, and XGBoost synthetic smoke run completed with pinned dependencies and reproducibility/serialization tests.
+- [ ] Phase 3 benchmark acceptance remains open until licensed real benchmark data and full protocol execution are available.
 - [x] Build cutoff-aware directed transaction graph from verified prepared data.
 - [x] Validate direction, namespace, delayed labels, future edge exclusion and duplicate/dangling rejection.
 - [x] Run graph builder on synthetic fixture and record graph statistics.
@@ -38,7 +39,7 @@
 - [ ] Train and compare a learned temporal model with static GNN on chronological data; dependency/data blockers remain.
 - [x] Implement covariate, prediction-shift and released-label performance signals.
 - [x] Test controlled ADWIN-style and Page-Hinkley shifts and ensure unlabeled events are not classified as concept drift.
-- [ ] Calibrate detector thresholds and false alarms on multi-seed real/semisynthetic streams; no trained model or benchmark dataset is available.
+- [ ] Calibrate detector thresholds and false alarms on multi-seed real/semisynthetic streams; only synthetic baseline smoke models exist and no benchmark dataset is available.
 - [x] Implement availability-gated incremental learner and bounded replay buffer.
 - [x] Test delayed labels, duplicates, checkpoint integrity and forgetting calculation.
 - [ ] Integrate replay with a trained graph model and evaluate multiple delay settings; training dependencies remain unavailable.
@@ -48,4 +49,44 @@
 - [x] Implement versioned linear contribution explanation and perturbation helper.
 - [x] Test contribution arithmetic, baseline dependence and input validation.
 - [ ] Measure trained-model explanation fidelity/stability and GNN subgraph evidence.
+- [x] Add immutable evidence versions with hashes and access scope.
+- [x] Add bounded deterministic retrieval and scoped graph neighborhood traversal.
+- [ ] Integrate Neo4j, document source ingestion, and authorization persistence.
+- [x] Add deterministic vector proxy, hybrid and graph retrieval rankings with P@K/R@K/MRR/nDCG.
+- [x] Test ranking metric arithmetic and deterministic ordering.
+- [ ] Replace proxy with reviewed embedding backend and run human-judged retrieval experiments.
+- [x] Add optional provider protocol and explicit no-provider result.
+- [x] Add structured report draft and scoped citation ID checks with human review flag.
+- [ ] Add strict schema/injection/contradiction verification, bounded provider calls and persistence.
+- [x] Add deterministic bounded case workflow with authorization, abstention and report stages.
+- [x] Test denied access, empty evidence, step/time limits and human review requirement.
+- [ ] Add durable LangGraph execution, provider cancellation and audit persistence.
+- [x] Add minimal FastAPI research-demo routes, request IDs, UUID/limit validation and explicit unavailable/empty responses.
+- [ ] Complete Phase 15 acceptance: authentication/authorization, durable jobs, populated domain routes, database integration, clean dependency install and service smoke test.
+- [x] Add Phase 16 responsive workspace shell, accessible navigation hooks and API-backed status/model/alert empty states.
+- [ ] Phase 16 browser/responsive and screen-reader validation; integrate real case/risk endpoints after Phase 15 completion.
+- [x] Phase 17 API response security headers, redacted validation errors and bounded declared request body.
+- [x] Phase 17 constrain untrusted provider output, delimit retrieved prompt content, and add UTC retention decision helper.
+- [ ] Phase 17 authentication, persistent retention/deletion, audit controls, provider payload capture and adversarial tool/markup evaluation.
+- [x] Phase 18 prespecified experiment input audit for A–I, with generated machine-readable and Markdown status.
+- [ ] Phase 18 execute experiments A–I with actual eligible inputs, uncertainty and programmatic result tables; readiness audit records all nine blocked.
+- [x] Phase 19 cross-module tests for temporal label availability, scoped evidence/report workflow and access denial.
+- [ ] Phase 19 full critical release gate remains blocked/partial; track evidence in docs/phase19-release-gates.md.
+- [x] Phase 20 add explicit pinned-dependency CI workflow and CPU API Dockerfile/non-root health check.
+- [ ] Phase 20 clean install/CI execution, digest-pinned image build, migrations, production monitoring and backup/restore rehearsal.
+- [x] Phase 21 update README, add contribution/security guidance and synthetic/benchmark data and model cards.
+- [ ] Phase 21 project distribution license, validated screenshots, trained-model card details and completed dependency/license audit remain open.
+- [x] Phase 22 manuscript readiness decision and evidence prerequisites documented; no results manuscript drafted without experiment artifacts.
+- [ ] Phase 22 execute experiments, verify literature, and draft manuscript from actual run artifacts only.
+- [x] Add separately navigable synthetic graphs, sign-in/sign-up UI previews, and explain `.env` template behavior.
+- [x] Add optional Gemini/Groq server-side assistant providers, local `.env` loading, bounded HTTP adapters, assistant UI and mocked adapter tests.
+- [ ] Configure a local provider key and verify a live provider response; no credential was available in this environment.
+- [x] Replace split charts on the Graphs page with an API-backed temporal transaction graph and add cutoff, delayed-label, and neighborhood tests over the synthetic fixture.
+- [x] Install pinned CI dependencies into `.venv`, run the synthetic logistic regression/random forest/XGBoost smoke training, and validate serialized predictions; these are not benchmark results.
+- [ ] Train GNN/temporal models and evaluate proposal metrics after PyTorch/PyG and licensed benchmark data are available.
+- [x] Phase 5: install CPU PyTorch, implement a sparse snapshot GCN, train on the Elliptic step-20 released-label prefix, and write temporal predictions on per-step snapshots.
+- [ ] Phase 5: compare GCN/GAT/GraphSAGE, repeat seeds, profile graph sizes, assess calibration, and validate the data license/provenance before claiming acceptance.
+- [ ] Production deployment remains blocked by missing benchmark validation, GNN artifacts, auth, persistence, monitoring, and security review; run the local demo using the README commands.
+- [ ] Implement authenticated sign-in/sign-up only after a secure backend identity/session service and persistence exist.
+- [ ] Complete Phases 16–22 sequentially; later phases remain unimplemented.
 - [ ] Complete Phases 2–22 sequentially; no implementation milestones currently complete.
